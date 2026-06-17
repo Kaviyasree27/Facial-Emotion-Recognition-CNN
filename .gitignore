@@ -1,0 +1,11 @@
+train/
+test/
+
+*.keras
+*.h5
+
+*.jpg
+*.jpeg
+*.png
+
+__pycache__/
